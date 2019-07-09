@@ -10,7 +10,9 @@ The application communicates through HTTP calls with the storing mechanism that 
 * Copy the created WAR file in the deploy folder of Liferay Portal and initialise the Tomcat
 
 **Docker image use**
+
 You can use this application by running the corresponding docker image available on the [Activage Docker Registry](https://docker-registry-activage.satrd.es/). You can run it using the provided docker-compose file. The application will be available at the following URL: [http://localhost:8080/web/activage/service-manager](http://localhost:8080/web/activage/service-manager). 
 
 **How to use it**
+
 For instructions of how to use it, please check the Poliformat platform and the corresponding course
