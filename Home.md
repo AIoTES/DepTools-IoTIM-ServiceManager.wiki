@@ -11,7 +11,7 @@ The application communicates through HTTP calls with the storing mechanism that 
 
 **Docker image use**
 
-You can use this application by running the corresponding docker image available on the [Activage Docker Registry](https://docker-registry-activage.satrd.es/). You can run it using the provided docker-compose file. The application will be available at the following URL: [http://localhost:8080/web/activage/service-manager](http://localhost:8080/web/activage/service-manager). 
+You can use this application by running the corresponding docker image available on the [Activage Docker Registry](https://docker-registry-activage.satrd.es/). You can run it using the following instructions: https://git.activageproject.eu/Deployment/DT-AIOTES_docker/src/master/Service%20Manager. 
 
 **How to use it**
 
